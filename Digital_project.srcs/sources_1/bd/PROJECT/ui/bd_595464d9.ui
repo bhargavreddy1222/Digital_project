@@ -1,0 +1,23 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Default View_ScaleFactor":"1.21215",
+   "Default View_TopLeft":"-580,-90",
+   "ExpandedHierarchyInLayout":"",
+   "guistr":"# # String gsaved with Nlview 7.8.0 2024-04-26 e1825d835c VDI=44 GEI=38 GUI=JA:24.0
+#  -string -flagsOSRD
+preplace port port-id_sys_clock -pg 1 -lvl 0 -x -540 -y -60 -defaultsOSRD
+preplace port port-id_uart_rx_0 -pg 1 -lvl 0 -x -540 -y 160 -defaultsOSRD
+preplace port port-id_uart_tx_0 -pg 1 -lvl 3 -x 350 -y 140 -defaultsOSRD
+preplace inst vio_0 -pg 1 -lvl 1 -x -190 -y 120 -defaultsOSRD
+preplace inst top_uart_hamming_alu_0 -pg 1 -lvl 2 -x 90 -y 130 -defaultsOSRD
+preplace netloc sys_clock_1 1 0 2 -340J 190 -40
+preplace netloc top_uart_hamming_alu_0_led 1 0 3 -330 220 NJ 220 210
+preplace netloc top_uart_hamming_alu_0_uart_tx 1 2 1 N 140
+preplace netloc uart_rx_0_1 1 0 2 -520J 200 -30J
+preplace netloc vio_0_probe_out0 1 1 1 -30 110n
+preplace netloc vio_0_probe_out1 1 1 1 -50 130n
+levelinfo -pg 1 -540 -190 90 350
+pagesize -pg 1 -db -bbox -sgen -660 -160 1030 740
+"
+}
+0
