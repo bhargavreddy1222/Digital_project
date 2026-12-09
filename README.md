@@ -29,8 +29,8 @@ Each UART byte is one Hamming(7,4) codeword: `{0, c7 c6 c5 c4 c3 c2 c1}`.
 - p2 = d0 ^ d2 ^ d3
 - p4 = d1 ^ d2 ^ d3
 
-**PC → FPGA (5 bytes):** `op`, `A[7:4]`, `A[3:0]`, `B[7:4]`, `B[3:0]`
-**FPGA → PC (3 bytes):** `R[7:4]`, `R[3:0]`, `{Z, N, C, V}`
+- **PC → FPGA (5 bytes):** `op`, `A[7:4]`, `A[3:0]`, `B[7:4]`, `B[3:0]`
+- **FPGA → PC (3 bytes):** `R[7:4]`, `R[3:0]`, `{Z, N, C, V}`
 
 | opcode | Operation | C / V meaning |
 |---|---|---|
